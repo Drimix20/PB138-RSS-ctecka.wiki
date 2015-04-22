@@ -15,8 +15,12 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 Martin Dřímal - získávání feedů z linku
 
 Michaela Bocánova
+
 Marek Turis - šablony pro export do xhtml
+
 Richard Žember - gui aplikace
+
+***
 
 1. Vytvoření gui
       a možnost zadání linku pro feedy (seznam)
