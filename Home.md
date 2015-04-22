@@ -9,7 +9,7 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 * Aplikace má režim náhled (částečná informace o feedu, nezobrazuje celý článek, ale pouze počáteční část) a pak celkový pohled na feed.
 * Aplikace umožňuje základní filtrování feedů.
 
-
+***
 
 ### Rozdělení práce
 **Martin Dřímal** - získávání feedů z linku
@@ -19,8 +19,6 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 **Marek Turis** - šablony pro export do xhtml
 
 **Richard Žember** - gui aplikace
-
-***
 
 1. Vytvoření gui
       * možnost zadání linku pro feedy (seznam)
