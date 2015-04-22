@@ -23,19 +23,19 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 ***
 
 1. Vytvoření gui
-      a možnost zadání linku pro feedy (seznam)
-      b požadavek na zobrazení feedů
-      c otevirání linku v prohlížeči
+      * možnost zadání linku pro feedy (seznam)
+      * požadavek na zobrazení feedů
+      * otevirání linku v prohlížeči
 2. Získávání feedů z linku
-      a refrešovací interval
+      * refrešovací interval
 3. Ukládání feedů
-      a parsování feedů
+      * parsování feedů
 3. Filtrování zobrazených feedů
-      a kategorie
-      b fulltextové vyhledávání
+      * kategorie
+      * fulltextové vyhledávání
 4. Kategorie
-      a definovani kategorii
-      b ukladani do xml
+      * definovani kategorii
+      * ukladani do xml
       
 
 
