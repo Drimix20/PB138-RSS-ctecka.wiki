@@ -20,6 +20,10 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 
 **Richard Žember** - gui aplikace
 
+***
+
+### Úkoly
+
 1. Vytvoření gui
       * možnost zadání linku pro feedy (seznam)
       * požadavek na zobrazení feedů
