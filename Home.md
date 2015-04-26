@@ -12,7 +12,7 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 ***
 
 ### Rozdělení práce
-**Martin Dřímal** - získávání feedů z linku
+**Martin Dřímal** - získávání feedů z linku + parsování do objektů
 
 **Michaela Bocánova**
 
