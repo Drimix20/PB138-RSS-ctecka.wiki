@@ -43,3 +43,10 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 
 
 
+***
+
+Návrh GUI aplikácie
+
+![](http://i.imgur.com/manpFmn.png)
+
+
