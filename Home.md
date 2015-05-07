@@ -49,4 +49,10 @@ Návrh GUI aplikácie (28. 4.)
 
 ![](http://i.imgur.com/manpFmn.png)
 
+Skutočná podoba GUI (7. 5. 2015)
+
+![](http://i.imgur.com/jd2Tcfp.png)
+
+
+
 
