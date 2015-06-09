@@ -53,6 +53,30 @@ Skutočná podoba GUI (7. 5. 2015)
 
 ![](http://i.imgur.com/jd2Tcfp.png)
 
+- ukladat sa bude všetko, načitavat tiež všetko, p
+- pri stiahnutí feedu sa obnový xml súbor a obnoví zobrazovací panel
+- v okne sa budú zobrazovat feedy v html
+- pridat kagetorie do ulozneho xml a do transformaci
+
+XML chujoviny
+- přepsat ukladanie pomoci java xml api - mayo505
+- validace configuration.xml -> zobrazeni chyby - Richard
+- validate kategorii - Misa
+- validace ulozenych feedu (xml) - mayo505
+- transformace do html pro nase gui - Richard
+- transformace do html pro weby (mayo505)
 
 
+GUI implementace
+- Add Feed - Drimal (hotovo)
+- Remove Feed - Drimal  
+- Show all - zobrazit uplne vsechno
+- Add to categry, bez none
+- Erase from category - dialog s vyberem moznosti, bez none - Drimal
+- Show category - dialog a uziv vybere jake kategorie - Drimal
+- New category - muzu vytvorit jakoukoliv kategorii - Drimal
+- Remove category - dialog s vyberem moznosti, bez none Misa
+- Filter - Misa
 
+- ak nie je nastavená kategoria feed.getCategory().getTitle() vráti "none"
+- xquery na filtrovani
