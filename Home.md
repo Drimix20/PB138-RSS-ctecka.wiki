@@ -58,7 +58,7 @@ Skutočná podoba GUI (7. 5. 2015)
 - v okne sa budú zobrazovat feedy v html
 - pridat kagetorie do ulozneho xml a do transformaci
 
-XML chujoviny
+XML zalezitosti
 - přepsat ukladanie pomoci java xml api - mayo505
 - validace configuration.xml -> zobrazeni chyby - Richard
 - validate kategorii - Misa
