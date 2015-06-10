@@ -59,10 +59,10 @@ Skutočná podoba GUI (7. 5. 2015)
 - pridat kagetorie do ulozneho xml a do transformaci
 
 XML zalezitosti
-- přepsat ukladanie pomoci java xml api - mayo505
+- přepsat ukladanie pomoci java xml api - mayo505 (hotovo)
 - validace configuration.xml -> zobrazeni chyby - Richard
 - validate kategorii - Misa
-- validace ulozenych feedu (xml) - mayo505
+- validace ulozenych feedu (xml) - mayo505 (hotovo)
 - transformace do html pro nase gui - Richard
 - transformace do html pro weby (mayo505)
 
