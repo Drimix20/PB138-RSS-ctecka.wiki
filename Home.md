@@ -61,10 +61,10 @@ Skutočná podoba GUI (7. 5. 2015)
 XML zalezitosti
 - přepsat ukladanie pomoci java xml api - mayo505 (hotovo)
 - validace configuration.xml -> zobrazeni chyby - Richard
-- validate kategorii - Misa
+- validate kategorii - Misa 
 - validace ulozenych feedu (xml) - mayo505 (hotovo)
 - transformace do html pro nase gui - Richard
-- transformace do html pro weby (mayo505)
+- transformace do html pro weby mayo505 (hotovo)
 
 
 GUI implementace
