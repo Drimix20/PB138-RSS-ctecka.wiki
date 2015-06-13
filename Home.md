@@ -69,7 +69,7 @@ XML zalezitosti
 
 GUI implementace
 - Add Feed - Drimal (hotovo)
-- Remove Feed - Drimal  
+- Remove Feed - Drimal (hotovo)
 - Show all - zobrazit uplne vsechno
 - Add to categry, bez none
 - Erase from category - dialog s vyberem moznosti, bez none - Drimal
