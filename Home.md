@@ -1,4 +1,4 @@
-# PB138-RSS-čtečka
+#PB138-RSS-čtečka
 
 Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadání URL RSS feedu, načtení, uložení pro offline čtení, šablonu pro zobrazení jako (X)HTML
 
