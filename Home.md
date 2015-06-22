@@ -16,7 +16,7 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 
 **Michaela Bocánová** - filtrovanie a kategorizácia feedov
 
-**Marek Turis** - šablony pro export do xhtml
+**Marek Turis** - šablona pre export do xhtml, schema pre validovanie uložených feedov, vytvorenie tried pre uloženie containera do súbora a načítanie súbora do containera. Sfunkčnenie zobrazovania feedov v GUI a tlačítko "Export to HTML"
 
 **Richard Žember** - gui aplikace
 
