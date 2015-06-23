@@ -11,9 +11,9 @@
 * Trieda RssFileReader s využitím API pre prácu s XML pre načítanie feedov a RssFeedReader pre vytvorenie jednotlivých feedov načíta súbor a feedy uloží do Containera. 
 
 **XSLT Šablóna pre export do HTML a tlačítko v GUI s výberom cieľovej cesty pre uloženie súboru**
-![Export](http://i.imgur.com/d83XCsN.png)
 * Šablóna pre transformovanie uložených feedov do súboru. Použítie CSS a Javascriptu umožňuje prehľadné prezeranie feedov v prehliadači
 * tlačítko "Export to HTML"
+* ![Export](http://i.imgur.com/d83XCsN.png)
 
 **XML Schema na validáciu uložených feedov**
 * XML Schema pre kontrolu správneho formátu ukladaných feedov. Využité pri načítaní feedov pomocou triedy RssFileReader
