@@ -12,7 +12,7 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 ***
 
 ### Rozdělení práce
-**Martin Dřímal** - získávání feedů z linku + parsování do objektů
+**[Martin Dřímal](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Martin-D%C5%99%C3%ADmal)** - získávání feedů z linku + parsování do objektů
 
 **Michaela Bocánová** - filtrovanie a kategorizácia feedov
 
