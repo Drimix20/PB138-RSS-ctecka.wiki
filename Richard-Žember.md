@@ -14,13 +14,15 @@ Prvotná verzia UI
 ![](https://camo.githubusercontent.com/5aae0aed1c86a3dcb18bb0e2583e6a2307399321/687474703a2f2f692e696d6775722e636f6d2f6a6432546366702e706e67)
 
 ***
-### Schéma a validácia konfiguračného súboru,
+### Schéma a validácia konfiguračného súboru
 * Vytvorená schéma ConfigurationSchema.xsd
 * Vytvorená trieda ConfigurationValidator.java určená na validáciu dokumentom proti schéme ConfigurationSchema.xsd
 * Implementácia tejto triedy do hlavnej triedy ReaderUI 
 * Implementácia triedy CategoryValidator do hlavnej triedy ReaderUI
 ***
+
 ### Šablóna pre zorazenie feedov v aplikácii + zoradenie podľa dátumu publikovania
+
 * Vytvorená šablóna app-sources.xsl určená na transformáciu dát pre zobrazenie v aplikácii
 ![](http://i.imgur.com/Lw5VoCk.png)
 
