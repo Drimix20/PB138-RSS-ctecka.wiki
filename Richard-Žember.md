@@ -1,5 +1,3 @@
-# Richard Žember
-
 ## Odvedená práca
 * Návrh GUI aplikácie
 * Schéma a validácia konfiguračného súboru,
