@@ -1,3 +1,5 @@
+[<< Dokumentácia](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Dokument%C3%A1cia)
+***
 # O projekte
 
 Výsledkom našej práce je desktopová aplikácia založená na jazyku Java, ktorá je schopná zobrazovať správy webového formátu RSS.
