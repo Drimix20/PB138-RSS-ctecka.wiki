@@ -1,7 +1,7 @@
 [<< Dokumentácia](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Dokument%C3%A1cia)
 ***
 
-**Obsluha aplikácie
+##Obsluha aplikácie
 
 Tu nájdete krátky návod, ako s aplikáciou pracovať.
 
@@ -12,7 +12,7 @@ Aplikácia pri prvom zapnutí nemá uložený žiadny feed. Pri stlačení tlač
 ![](http://i.imgur.com/KvefqPY.png)
 ***
 
-Prvým krokom je teda pridávanie feedov. Aplikácia dokáže naraz zobraziť viac než jeden feed. 
+Prvým krokom je teda pridávanie zdrojov. Aplikácia dokáže naraz zobraziť články z viac než jedného zdroja. 
 Po kliknutí na tlačidlo Add Feed sa zobrazí dialógové okno, kde užívateľ vloží URL zdroja a svoj vlastný názov pre zdroj.
 ![](http://i.imgur.com/bKWG6bA.png)
 ***
@@ -37,6 +37,7 @@ Kategórie slúžia na selektívne zobrazenie zdrojov. Po stlačení tlačidla S
 ![](http://i.imgur.com/J1zmT4Z.png)
 
 Pre zobrazenie všetkých zdrojov je možné zvoliť všetky kategórie, alebo jednoducho použiť tlačidlo Show All.
+![](http://i.imgur.com/Lw5VoCk.png)
 
 ***
 
@@ -54,3 +55,6 @@ Funkcia Search slúži na filtrovanie záznamov podľa definovateľných paramet
 ![](http://i.imgur.com/vSidCJm.png)
 ***
 
+Tým končí toto rýchle predstavenie funkcií aplikácie.
+[<< Dokumentácia](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Dokument%C3%A1cia)
+***
