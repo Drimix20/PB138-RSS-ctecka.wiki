@@ -57,3 +57,8 @@ GUI implementace
 - Filter - Misa
 
 - ak nie je nastavená kategoria feed.getCategory().getTitle() vráti "none"
+
+***
+
+Konečná podoba GUI
+![](http://i.imgur.com/KvefqPY.png)
