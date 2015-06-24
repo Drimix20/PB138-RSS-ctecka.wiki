@@ -2,6 +2,7 @@
 * Návrh GUI aplikácie
 * Schéma a validácia konfiguračného súboru,
 * Šablóna pre zorazenie feedov v aplikácii + zoradenie podľa dátumu publikovania
+
 ***
 
 ### Návrh GUI aplikácie
