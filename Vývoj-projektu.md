@@ -1,5 +1,7 @@
 ### Úkoly
 
+**Stav - hotovo**
+
 1. Vytvoření gui
       * možnost zadání linku pro feedy (seznam)
       * požadavek na zobrazení feedů
