@@ -1,5 +1,5 @@
 * [O  projekte](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/O-projetke)
-* Obsluha aplikácie, GUI
+* [Obsluha aplikácie, GUI](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Obsluha-aplik%C3%A1cie,-GUI)
 
 ***
 
