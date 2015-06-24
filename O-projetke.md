@@ -5,3 +5,8 @@ Výsledkom našej práce je desktopová aplikácia založená na jazyku Java, kt
 Aplikácia dokáže priraďovať feedy do kategórií, selektívne ich zobraziť a články filtrovať podľa užívateľom zvolených podmienok, pričom jednotlivé záznamy z viacerých zdrojov budú zoradené podľa dátumu.
 
 Pri vypnutí aplikácie sa pridané feedy zaznamenajú do konfiguračného súboru, z ktorého sa znovu pri zapnutí načítajú do aplikácie.
+
+Použité jazyky:
+* Java
+* XML
+* XSLT (+HTML, CSS)
