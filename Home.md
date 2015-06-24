@@ -79,4 +79,3 @@ GUI implementace
 - Filter - Misa
 
 - ak nie je nastavená kategoria feed.getCategory().getTitle() vráti "none"
-- xquery na filtrovani
