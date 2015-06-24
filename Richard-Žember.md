@@ -19,6 +19,7 @@ Prvotná verzia UI
 * Vytvorená trieda ConfigurationValidator.java určená na validáciu dokumentom proti schéme ConfigurationSchema.xsd
 * Implementácia tejto triedy do hlavnej triedy ReaderUI 
 * Implementácia triedy CategoryValidator do hlavnej triedy ReaderUI
+
 ***
 
 ### Šablóna pre zorazenie feedov v aplikácii + zoradenie podľa dátumu publikovania
