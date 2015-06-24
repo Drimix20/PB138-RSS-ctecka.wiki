@@ -20,7 +20,7 @@ Vytvořte desktopovou aplikaci pro čtení RSS zdrojů, aplikace umožní zadán
 
 **[Marek Turis](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Marek-Turis)** - šablona pre export do xhtml, schema pre validovanie uložených feedov, vytvorenie tried pre uloženie containera do súbora a načítanie súbora do containera. Sfunkčnenie zobrazovania feedov v GUI a tlačítko "Export to HTML"
 
-**Richard Žember** - gui aplikace
+**Richard Žember** - Návrh GUI aplikácie, schéma a validácia konfiguračného súboru, šablóna pre zorazenie feedov v aplikácii + zoradenie podľa dátumu publikovania
 
 ***
 
