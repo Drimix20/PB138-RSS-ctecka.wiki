@@ -1,3 +1,7 @@
+[<< Dokumentácia](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Dokument%C3%A1cia)
+***
+
+
 Po pridaní URL užívateľom sa obsah RSS feedu uloží do súboru feeds.xml. Obsahuje údaje o každom zdroji, ktorý užívateľ pridal, a samozrejme články z jednotlivých zdrojov.
 
 Koreňový element sources obsahuje elementy source reprezentujúce jeden RSS zdroj. Každý zdroj má atribút category, ktorý špecifikuje, do ktorej užívateľom vytvorenej kategórie zdroj patrí. Uzly item predstavujú jednotlivé články. Tento Súbor je validovaný súborom sources.xsl.
