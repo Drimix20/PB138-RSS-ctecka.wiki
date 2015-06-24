@@ -25,6 +25,7 @@ Zdroje je možné priraďovať do kategórií. Na vytvorenie kategórie slúži 
 ![](http://i.imgur.com/Ztid1wk.png)
 
 V dropdown menu si potom zvolí feed a kategóriu, do ktorej chce feed pridať, a stlačí Add to Category.
+
 ![](http://i.imgur.com/MqrZNtX.png?1)
 ***
 
