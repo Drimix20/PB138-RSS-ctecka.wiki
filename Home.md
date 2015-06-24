@@ -1,4 +1,4 @@
-#RSS-čtečka
+#RSS čtečka
 
 ## Zadanie projektu a rozdelenie práce
 
