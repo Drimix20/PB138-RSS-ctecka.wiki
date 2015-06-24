@@ -39,6 +39,7 @@ Pre zobrazenie všetkých zdrojov je možné zvoliť všetky kategórie, alebo j
 ***
 
 Kategórie sa dajú odstrániť pomocou Delete Category. V okne užívateľ zvolí, ktoré kategórie chce odstrániť.
+
 ![](http://i.imgur.com/Od5yRGw.png)
 
 ***
