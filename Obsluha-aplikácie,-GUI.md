@@ -35,6 +35,7 @@ Tlačidlo Remove from Category slúži na odstránenie zdroju z kategórie. V ho
 
 Kategórie slúžia na selektívne zobrazenie zdrojov. Po stlačení tlačidla Select Category si užívateľ vyberie kategórie, ktoré sa zobrazia v hlavnom okne. 
 ![](http://i.imgur.com/J1zmT4Z.png)
+
 Pre zobrazenie všetkých zdrojov je možné zvoliť všetky kategórie, alebo jednoducho použiť tlačidlo Show All.
 
 ***
@@ -45,4 +46,11 @@ Kategórie sa dajú odstrániť pomocou Delete Category. V okne užívateľ zvol
 
 ***
 
+Export to HTML slúži na vytvorenie html súboru nezávislého na aplikácii. Užívateľ špecifikuje cestu, kde sa súbor vytvorí. Tento súbor obsahuje údaje o kategóriách a umožňuje medzi nimi prepínať.
+![](http://i.imgur.com/aPbIgdl.png)
+***
+
+Funkcia Search slúži na filtrovanie záznamov podľa definovateľných parametrov. Užívateľ vytvorí dotaz a aplikácia zobrazí iba záznamy splňujúce podmienku v dotaze. 
+![](http://i.imgur.com/vSidCJm.png)
+***
 
