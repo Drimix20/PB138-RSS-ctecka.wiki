@@ -5,7 +5,9 @@
 * Schéma a validácia konfiguračného súboru,
 * Šablóna pre zorazenie feedov v aplikácii + zoradenie podľa dátumu publikovania
 ***
+
 ### Návrh GUI aplikácie
+
 * Vytvorenie návrhu v grafickom editore
 * Prevedenie návrhu do formy Swing UI pomocou NetBeans
 * Editácia parametrov - hlavné textové pole needitovateľné, nastavené na zobrazenie HTML
