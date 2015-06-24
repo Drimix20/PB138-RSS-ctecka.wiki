@@ -9,7 +9,8 @@ V prípade exportu do osobitného súboru HTML sa používa šablóna sources.xs
 
 
 ```
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><sources>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<sources>
     <source category="tech" url="http%3A%2F%2Fwww.dsl.sk%2Fexport%2Frss_articles.php">
         <title><![CDATA[DSL.sk]]></title>
         <link><![CDATA[http://www.dsl.sk/]]></link>
