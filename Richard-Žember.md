@@ -9,7 +9,9 @@
 * Vytvorenie návrhu v grafickom editore
 * Prevedenie návrhu do formy Swing UI pomocou NetBeans
 * Editácia parametrov - hlavné textové pole needitovateľné, nastavené na zobrazenie HTML
+
 ***
+
 Prvotná verzia UI
 ![](https://camo.githubusercontent.com/5aae0aed1c86a3dcb18bb0e2583e6a2307399321/687474703a2f2f692e696d6775722e636f6d2f6a6432546366702e706e67)
 
