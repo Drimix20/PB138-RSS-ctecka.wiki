@@ -8,7 +8,20 @@
 ***
 
 ### Filtrovanie
-- 
+- Trieda SearchField.java obsahuje vymenovanie polí (atribútov) feedov a itemov, v ktorých je možné vyhľadávať.
+- Trieda SearchCondition.java obsahuje vymenovanie podmienok vyhľadávania.
+- Trieda SearchQuery.java umožňuje vytvoriť dotaz pozostávajúci z podmienky, poľa a výrazu. Metódy matchFeed a matchItem rozhodujú, či daný feed/item vyhovuje dotazu.
+- Trieda SearchQueryManager.java je interface a SarchQueryManagerImpl jeho implementácia. Umožňuje operácie add, remove a getAllQueries.
+- Trieda SearchManager.java je interface a SearchManagerImpl.java jeho implementácia. Umožňuje spustiť prehľadávanie feedov a itemov v kontejneri.
+
+***
+
+### Postup pri zadaní vyhľadávania
+1. Vytvorenie dotazov. (Ak nezáleží, ktorý atribút/pole sa má kontrolovať, nastaviť na ANY.)
+1. Nastavenie vyhľadávania pre feedy alebo itemy.
+1. Nastavenie, či má byť medzi dotazmi logický súčin alebo súčet.
+1. Spustenie vyhľadávania.
+1. V prípade potreby vrátenie posledného vyhľadávania.
 
 ***
 
