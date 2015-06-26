@@ -13,6 +13,7 @@
 - Trieda SearchQuery.java umožňuje vytvoriť dotaz pozostávajúci z podmienky, poľa a výrazu. Metódy matchFeed a matchItem rozhodujú, či daný feed/item vyhovuje dotazu.
 - Trieda SearchQueryManager.java je interface a SarchQueryManagerImpl jeho implementácia. Umožňuje operácie add, remove a getAllQueries.
 - Trieda SearchManager.java je interface a SearchManagerImpl.java jeho implementácia. Umožňuje spustiť prehľadávanie feedov a itemov v kontejneri.
+- [Príklad...](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Príklad-filtrovania)
 
 ***
 
