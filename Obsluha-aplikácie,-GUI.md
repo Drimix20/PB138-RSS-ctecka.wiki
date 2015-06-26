@@ -53,7 +53,8 @@ Kategórie sa dajú odstrániť pomocou **Delete Category**. V okne užívateľ 
 
 Funkcia **Search** slúži na filtrovanie záznamov podľa definovateľných parametrov. Užívateľ vytvorí dotaz a aplikácia zobrazí iba záznamy splňujúce podmienku v dotaze. 
 ![](http://i.imgur.com/vSidCJm.png)
-Podrobnejší návod [tu.](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Pr%C3%ADklad-filtrovania) 
+
+Podrobnejší návod [**tu.**](https://github.com/Drimix20/PB138-RSS-ctecka/wiki/Pr%C3%ADklad-filtrovania) 
 ***
 
 Tým končí rýchle predstavenie funkcií aplikácie.
