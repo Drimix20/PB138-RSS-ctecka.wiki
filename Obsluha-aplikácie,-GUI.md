@@ -6,6 +6,8 @@
 Tu nájdete krátky návod, ako s aplikáciou pracovať.
 
 
+Pre spustenie aplikácie odporúčame používať NetBeans IDE. Po naklonovaní tohto repozitára spustite triedu /reader/Main.java, alebo alternatívne /gui/ReaderUI.java.
+
 ***
 
 Aplikácia pri prvom zapnutí nemá uložený žiadny feed. Pri stlačení tlačidla **Show All** sa zobrazí len prázdne okno.
